@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:06,600
+¡Bienvenido a LASERON! El programa para grabar y cortar con láser por WiFi.
+
+2
+00:00:06,700 --> 00:00:11,750
+En esta demostración vas a ver cómo funciona y todo lo que puede hacer.
+
+3
+00:00:11,850 --> 00:00:21,200
+Esta es la pantalla principal: a la izquierda los ajustes, y a la derecha la mesa de trabajo, con grilla y reglas en milímetros.
+
+4
+00:00:21,300 --> 00:00:29,400
+En la pestaña Máquina escribes la dirección de la grabadora. LASERON trabaja con FluidNC por WiFi.
+
+5
+00:00:29,500 --> 00:00:35,700
+Presionas Conectar, y el programa lee de la máquina su área de trabajo y su potencia.
+
+6
+00:00:35,800 --> 00:00:44,050
+Puedes abrir imágenes JPG, PNG o BMP, y también dibujos SVG y DXF.
+
+7
+00:00:44,150 --> 00:00:52,700
+El dibujo se mueve arrastrándolo, y se agranda desde las esquinas. La regla marca dónde está el cursor.
+
+8
+00:00:52,800 --> 00:00:59,550
+También puedes escribir medidas exactas, girarlo, espejarlo o centrarlo en la mesa.
+
+9
+00:00:59,650 --> 00:01:09,050
+Los dibujos vectoriales se preparan solos para cortar. Puedes tener varios diseños a la vez, cada uno con sus ajustes.
+
+10
+00:01:09,150 --> 00:01:17,450
+Para grabar eliges el barrido: horizontal, vertical o cruzado, con la cantidad de pasadas que quieras.
+
+11
+00:01:17,550 --> 00:01:28,050
+Ajustas la velocidad, la potencia y la separación entre líneas. La imagen puede ir en grises, en blanco y negro, o tramada.
+
+12
+00:01:28,150 --> 00:01:36,000
+Para cortar, el láser sigue los contornos, primero los interiores, con varias pasadas si hace falta.
+
+13
+00:01:36,100 --> 00:01:47,050
+La potencia normal es M4, que apaga el láser si la cabeza se detiene. La potencia constante M3 es opcional, y exige más cuidado.
+
+14
+00:01:47,150 --> 00:01:54,150
+Antes de gastar material, la simulación te muestra el recorrido completo, sin mover la máquina.
+
+15
+00:01:54,250 --> 00:02:05,350
+Puedes reproducirlo, detenerlo, volver al inicio, o mover la barra a cualquier momento. El punto rojo indica que el láser está encendido.
+
+16
+00:02:05,450 --> 00:02:11,250
+Primero graba, cruzando las líneas, y al final corta el contorno.
+
+17
+00:02:11,350 --> 00:02:17,600
+El botón Home lleva la cabeza a su punto de partida, usando los finales de carrera.
+
+18
+00:02:17,700 --> 00:02:28,650
+Con Centrar, el láser recorre una y otra vez el contorno del trabajo, muy suave, al 3 % de potencia. Así acomodas la pieza.
+
+19
+00:02:28,750 --> 00:02:35,650
+Cuando queda bien ubicada, presionas el botón otra vez.
+
+20
+00:02:35,750 --> 00:02:45,650
+Con Seguimiento, haces clic en la mesa y la cabeza te sigue. Sirve para ubicar y medir sobre el material.
+
+21
+00:02:45,750 --> 00:02:54,200
+Al presionar Iniciar, el programa pide confirmación y comienza el trabajo. La barra muestra el avance.
+
+22
+00:02:54,300 --> 00:02:59,200
+Puedes pausar sin perder la posición, y después continuar.
+
+23
+00:02:59,300 --> 00:03:03,300
+El botón Detener frena todo en cualquier momento.
+
+24
+00:03:03,400 --> 00:03:10,600
+El envío por WiFi está cuidado: cada orden espera su confirmación y nunca se desborda la cola.
+
+25
+00:03:10,700 --> 00:03:17,550
+Ante un error, una alarma o un corte de conexión, el trabajo se detiene y te avisa.
+
+26
+00:03:17,650 --> 00:03:23,500
+Además puedes guardar el código G en un archivo, para usarlo cuando quieras.
+
+27
+00:03:23,600 --> 00:03:31,000
+Recuerda siempre: usa gafas de protección, ventila el lugar, y no dejes la máquina sola.
+
+28
+00:03:31,100 --> 00:03:38,150
+Agradecemos al equipo de desarrollo de FluidNC, por brindarnos una magnífica herramienta.
+
+29
+00:03:38,250 --> 00:03:43,600
+Esto fue LASERON. ¡Gracias por ver este video!
