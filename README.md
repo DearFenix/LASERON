@@ -22,11 +22,14 @@ descomprimilo completo y abrí `LASERON.exe`. No hace falta instalar nada.
 - Dibujos vectoriales: SVG y DXF.
 - Circuitos impresos: Gerber con taladros, incluso el `.zip` o la carpeta de salida de Altium.
   Genera una imagen por capa de cobre, con los agujeros; la capa inferior sale espejada.
+  Al abrirlo pregunta si querés dejar a todos los agujeros el mismo diámetro (por defecto 0,30 mm).
 
 **Preparar el trabajo**
 - Mover, escalar, girar, espejar y duplicar sobre la mesa, con reglas en milímetros.
 - Varios dibujos a la vez, cada uno con sus ajustes y con la opción de procesarlo o no.
 - Pincel de tamaño ajustable para excluir zonas del grabado y del corte.
+- Recuerda lo que usaste: velocidad, potencia, invertir, posición y demás valores quedan guardados
+  para el próximo diseño.
 
 **Modos**
 - **Grabar:** barrido horizontal, vertical o cruzado, con varias pasadas, en escala de grises,
@@ -40,8 +43,11 @@ descomprimilo completo y abrí `LASERON.exe`. No hace falta instalar nada.
 - Conexión por WiFi (TCP o WebSocket) o por cable USB.
 - Home, movimientos manuales, **Centrar** (recorre el contorno del trabajo) y **Seguimiento**
   (la cabeza va donde hacés clic).
-- Simulación en pantalla antes de iniciar, sin mover la máquina.
-- Pausa, reanudar y detener. También permite guardar el G-code.
+- Simulación en pantalla antes de iniciar, sin mover la máquina, y **Vista previa** del trabajo terminado.
+- Cada trabajo empieza haciendo Home. Mientras trabaja, el diseño se va dibujando en pantalla.
+- Pausa y detener (DETENER apaga el láser y lleva la cabeza a Home). También permite guardar el G-code.
+- Si el trabajo se corta (WiFi, error o detener), **Iniciar** pasa a ser **Reanudar** y sigue desde donde
+  quedó la cabeza, sin repetir lo ya hecho.
 
 **Envío cuidado**
 - No llena el buffer de la placa y espera la confirmación de cada orden.
@@ -49,8 +55,8 @@ descomprimilo completo y abrí `LASERON.exe`. No hace falta instalar nada.
 - Usa potencia dinámica (M4) por defecto; la potencia constante (M3) es opcional.
 
 ## Lo que todavía no hace
-- Guardar proyectos (la ubicación y los ajustes se pierden al cerrar).
-- Retomar un trabajo detenido.
+- Guardar proyectos completos (se recuerdan los últimos valores usados y la posición, pero no los diseños abiertos).
+- Retomar un trabajo después de cerrar el programa (si se corta la conexión con el programa abierto, sí se puede reanudar).
 - Compensar el ancho del haz al cortar.
 - Abrir textos de SVG o DXF sin convertirlos antes a trayectos.
 
